@@ -1,0 +1,38 @@
+body {
+    background-color: white;
+    width: 1000px;
+    margin-left: 400px;
+}
+
+div {
+    border: 1px solid black;
+}
+
+.container#header {
+    background-color: green;
+    color: white;
+}
+
+a:link {
+    color: black;
+}
+
+a:visited {
+    color: black;
+}
+
+a:hover {
+    color: blue;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+#update {
+    text-align: center;
+}

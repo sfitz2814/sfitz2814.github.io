@@ -2,9 +2,138 @@
 <html>
     <head>
         <title>CS499 Capstone Project - Sean Fitzpatrick</title>
+        <link rel="stylesheet" href="css/styles.css">
     </head>
     <body>
-        <h1>CS 499 Capstone Project</h1>
-        <h2>Sean Fitzpatrick</h2>
+        <div class="container">
+            <div class="container" id="header">
+                <h1>Sean Fitzpatrick ePortfolio</h1>
+                <h2>SNHU CS499 Computer Science Capstone</h2>                
+            </div>
+            <div class="container" id="intro">
+                <h2>Introduction</h2>
+                <p>This ePortfolio showcases the knowledge I have gained during my time at SNHU enrolled in the B.S. Computer Science
+                 program. Throughout the program, I have developed skills in software development, UI/UX design, software security, 
+                 algorithmic design and implementation, database management, and many other concepts. 
+                </p>
+            </div>
+            <div class="container" id="toc">
+                <h2>Table of contents</h2>
+                <ul>
+                    <li><a href="#selfassess">Self-Assessment</a></li>
+                    <li><a href="#codereview">Code Review</a></li>
+                    <li><a href="#enhance1">Enhancement 1 - Software Engineering and Design</a></li>
+                    <li><a href="#enhance2">Enhancement 2 - Algorithms and Data Structures</a></li>
+                    <li><a href="#enhance3">Enhancement 3 - Databases</a></li>
+                    <li>Links</li>
+                    <ul>
+                        <li><a href="downloads/cs360_module7_option3_weight_tracker_sean_fitzpatrick.zip">Project Download - Original Version of Weight Tracker Android Application</a></li>
+                        <li>Enhanced version - Current</li>
+                        <li>Full-Stack web application</li>
+                    </ul>
+                    <li><a href="#conclusion">Conclusion</a></li>
+                </ul>
+            </div>
+            <div class="container" id="selfassess">
+                <h3>Self-Assessment</h3>
+                <p>The professional self-assessment will demonstrate my growth as a software developer 
+                    throughout the Computer Science program and explain how the knowledge and skills I have 
+                    gained have prepared me for a career in the field. I will reflect on my experiences with 
+                    software development, programming, database management, algorithm design, and application 
+                    security, as well as my ability to approach technical challenges through problem-solving 
+                    and critical thinking. I will also discuss the importance of communication and collaboration 
+                    in software development, including the ability to explain technical concepts to different 
+                    audiences and contribute effectively to team projects.</p>
+                <p>I will use my ePortfolio enhancements as examples of my ability to apply these skills to 
+                    practical computing problems. The improvements to my Android weight tracker application will 
+                    demonstrate my ability to evaluate an existing application, identify areas for improvement, 
+                    and implement solutions that expand its functionality. I will also reflect on the importance 
+                    of considering user needs, maintaining code quality, and incorporating security practices 
+                    when developing software.</p>
+                <p>The professional self-assessment will support all five course outcomes by demonstrating my 
+                    understanding of collaboration, professional communication, algorithmic problem-solving, 
+                    computing techniques, and software security. It will also provide an opportunity to evaluate 
+                    my strengths, identify areas where I can continue to improve, and explain how my technical and 
+                    professional skills will contribute to my future career in computer science.</p>
+            </div>
+            <div class="container" id="codereview">
+                <h3>Code Review</h3>
+                <p>The code review will demonstrate my ability to analyze and evaluate an existing software 
+                    application and identify areas for improvement. I will review the source code of my weight 
+                    tracker mobile android mobile application, developed using Java with Android Studio, explain 
+                    its current functionality, structure and limitations. This will include an examination of the 
+                    user interface, database operations and methods for storing and retrieving weight records. I 
+                    will identify areas where the application can be improved through the implementation of the 
+                    line graph intended to visualize weight progress, a date-based search algorithm for filtering 
+                    records, and migration of the SQLite database to a MongoDB Atlas database to support both mobile 
+                    and web applications.</p>
+                <p>The code review will demonstrate my understanding of software design, algorithmic principles, 
+                    database management and application architecture. I will also discuss the technical challenge 
+                    and design considerations associated with implementing these enhancements, including maintaining 
+                    current functionality, improving data accessibility, and protecting user information. This will 
+                    primarily support Course Outcomes 2, 3, 4, and 5 by demonstrating my ability to communicate 
+                    technical concepts, evaluate computing solutions, apply development practices and recognize 
+                    potential security concerns.</p>
+                <p>Code Review Video Link</p>
+            </div>
+            <div class="container" id="enhance1">
+                <h3>Enhancement 1 - Software Engineering and Design</h3>
+                <p>The artifact that will be enhanced is the Weight Tracker mobile application, 
+                    final project from CS360 Mobile Architect and Programming</p>
+                <p>This enhancement will improve the application’s usability by allowing users to 
+                    visualize their weight changes over time, making it easier to identify trends 
+                    and determine whether they are progressing toward their goal weight. It will 
+                    feature the implementation of a new display for the recorded data in the weight 
+                    tracker application. The application will READ recorded data from the database, 
+                    plot points on the line graph corresponding to the recorded weight data. The 
+                    graph will compare the recorded data to the weight that was chosen by the user 
+                    to illustrate how close they are to achieving their goal weight.</p>
+
+            </div>
+            <div class="container" id="enhance2">
+                <h3>Enhancement 2 - Algorithms and Data Structures</h3>
+                <p>The artifact that will be enhanced is the Weight Tracker mobile application, 
+                    final project from CS360 Mobile Architect and Programming</p>
+                <p>This enhancement will allow users to search their recorded data for specific 
+                    weights during set periods of time. Specifically, the user will be able to 
+                    show recorded waits from “All Time”, “1 year”, “6 Months” and “1 week”. To 
+                    accomplish this, I will integrate a search algorithm to look through the date 
+                    column of the database and display only data from the requested period. The 
+                    search algorithm will be determined by use of Big O notation. This enhancement 
+                    will require a change to the layout of the interface by adding tabs or buttons 
+                    that can trigger the search algorithm which will then automatically refresh both 
+                    the data table and the line graph to show the requested dates and weights.</p>
+            </div>
+            <div class="container" id="enhance3">
+                <h3>Enhancement 3 - Databases</h3>
+
+                <p>The artifact that will be enhanced is the Weight Tracker mobile application, 
+                    final project from CS360 Mobile Architect and Programming</p>
+
+                <p>This enhancement will demonstrate my skills in algorithmic design, Java programming, 
+                    database management and user interface development. I will demonstrate my ability to 
+                    develop a search algorithm that retrieves specific records from the application’s 
+                    existing database based on a user-selected time frame. This will require implementing 
+                    conditional statements, date calculations, and database queries to identify and retrieve 
+                    records that meet the selected criteria. Additionally, I will demonstrate my ability to 
+                    integrate the search functionality into the application’s existing user interface by 
+                    implementing buttons that allow users to select different time frames. The enhancement 
+                    will also require updating both the existing data table and the line graph from the first 
+                    enhancement to display the filtered results. Finally, I will demonstrate my problem-solving 
+                    and testing skills by verifying that the algorithm accurately retrieves the correct records 
+                    and handles the situations where no matching data is available.</p>
+
+            </div>
+            <div class="container" id="footer">
+                <h2 id="conclusion">Conclusion</h2>
+                <p>This ePortfolio is a living document and will continue to be updated and improved throughout
+                    the development lifecycle of this project. As enhancements are developed and integrated into 
+                    the application, the sections associated with them will be updated with screenshots and developmental
+                    explanations.</p>
+                <p id="update">Last Updated: 11/1/2026
+                    <br>
+                    By: Sean Fitzpatrick</p>
+            </div>
+        </div>
     </body>
 </html>
