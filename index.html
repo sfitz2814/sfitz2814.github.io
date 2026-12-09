@@ -165,28 +165,28 @@
             <h3>Enhancement 2 - Algorithms and Data Structures</h3>
             <a href="enhancements/cs499_module4_enhancement2_sean_fitzpatrick.zip">Enhancement 2 Download</a><br>
             <br>
-            <p> The artifact used for the Data Structures and Algorithms portion of the project is the same one used for
+            <p>     The artifact used for the Data Structures and Algorithms portion of the project is the same one used for
                 the first enhancement: CS360 Mobile Architecture and Programming final project, a weight tracker mobile
                 application. Like I had said in the previous milestone entry, this artifact was chosen because I use the
                 application regularly as part of my own weight loss journey. Since I started using it, I have taken
                 notes about changes I would make that I hadn’t thought of or was unable to implement during initial
                 development.</p>
 
-            <p> For the second enhancement of the weight tracker application, I implemented a date-range filtering
+            <p>     For the second enhancement of the weight tracker application, I implemented a date-range filtering
                 system that utilizes a sorted ArrayList and binary search algorithm. The previous iteration of the
                 application displayed all weight records in the database linked to a specific user account. This
                 functionality allowed users to review their recorded weights, it did not provide a way to examine their
                 progress over specific periods. I wanted to improve this functionality while also demonstrating my
                 ability to select and implement data structures and algorithms.</p>
 
-            <p> The enhancement began with the development of the WeightDateSearch java class, which handles the
+            <p>     The enhancement began with the development of the WeightDateSearch java class, which handles the
                 organization and searching of weight records. This class uses an ArrayList to store the records along
                 with corresponding dates, converted into numerical timestamps. The ArrayList was chosen because it
                 supports efficient indexed access, which is necessary for binary search. The records are sorted
                 chronologically using Collections.sort(), with their database IDs serving as a secondary sorting
                 criterion when multiple records share the same date.</p>
 
-            <p> Two methods, lowerBound() and upperBound(), were implemented after organizing the records. The
+            <p>     Two methods, lowerBound() and upperBound(), were implemented after organizing the records. The
                 lowerBound() method identifies the first record that has a date greater than or equal to the selected
                 starting date, while upperBound() identifies the first record with a date greater than the ending date.
                 These methods allow the application to identify the boundaries of a requested date range without
@@ -197,25 +197,25 @@
                 allowed me to compare their computational complexity and measure the performance differences between
                 them.</p>
 
-            <p> Four radio buttons were added for the date range options: all time, 1 year, 6 months and 1 week. When an
+            <p>     Four radio buttons were added for the date range options: all time, 1 year, 6 months and 1 week. When an
                 option is selected, the application calculates the appropriate date boundaries and calls the binary
                 search method. The matching records are stored in a shared collection called visibleRecords, which is
                 then used to update both the line graph and the data table.</p>
 
-            <p> The application’s record-management functionality was also modified so that the sorted index is rebuilt
+            <p>     The application’s record-management functionality was also modified so that the sorted index is rebuilt
                 whenever a weight entry is added or deleted. This ensures that the search algorithm operates on current
                 data. The application’s organization was also improved by separating the search functionality into its
                 own class, making the algorithm independently testable without requiring direct access to the android
                 interface or the SQLite database.</p>
 
-            <p> To verify the accuracy and reliability of the enhancement, I developed a series of test using Junit.
+            <p>     To verify the accuracy and reliability of the enhancement, I developed a series of test using Junit.
                 These tests evaluated the binary search algorithm under several conditions, including filtering records
                 within the specified date range, comparing the results with of linear and binary search, handling empty
                 datasets, processing duplicate dates, returning no results when no records match, and including records
                 located exactly on the selected date boundaries. All six tests passed, demonstrating that the algorithm
                 produced the expected results for the tested scenarios.</p>
 
-            <p> I encountered two issues during development that required debugging. The first involved the date format
+            <p>     I encountered two issues during development that required debugging. The first involved the date format
                 used when converting stored data into timestamps. I initially used a MM/DD/YYYY format, which caused the
                 application to interpret the dates incorrectly and prevented records from being entered into the sorted
                 collection. Once I switched it to the correct format of MM/dd/yyyy, the data was entered into the sorted
@@ -223,12 +223,12 @@
                 lower search boundary in the wrong direction. Correcting the logic ensured that the algorithm properly
                 narrowed the search space and returned the expected results.</p>
 
-            <p> After completing the functional tests, I developed a benchmark test to evaluate the performance of the
+            <p>     After completing the functional tests, I developed a benchmark test to evaluate the performance of the
                 linear and binary search algorithms. The benchmark generated datasets containing 1,000, 10,000 and
                 100,000 weight records. Each dataset was used to construct a sorted index, followed by 2,000 warm-up
                 iterations and 10,000 measured iterations for each search algorithm.</p>
 
-            <p> As the dataset increased, the results demonstrated a significant difference in search performance.
+            <p>     As the dataset increased, the results demonstrated a significant difference in search performance.
                 Binary search completed the measured queries of 100,000 records 1,251 times faster than linear search.
                 These results are consistent with the theoretical time complexities of the two algorithms.
                 These benchmark results represent the performance of the algorithms under the specific testing
@@ -236,36 +236,38 @@
                 evidence that binary search is an effective choice for repeatedly filtering a sorted collection of
                 weight records.</p>
 
-            <p> This enhancement allowed me to demonstrate my ability to apply algorithms and data structures to solve a
+            <p>     This enhancement allowed me to demonstrate my ability to apply algorithms and data structures to solve a
                 practical software development problem. Rather than relying exclusively on database queries to filter
                 records, I implemented a reusable searching component that organizes data and retrieves matching entries
                 efficiently. This approach required me to consider how the choice of data structure affects algorithm
                 performance and how those decisions influence the overall application.</p>
 
-            <p> The enhancement supports Course Outcome 3, which focuses on designing and evaluating computing solutions
+            <p>     The enhancement supports Course Outcome 3, which focuses on designing and evaluating computing solutions
                 using computer science practices and standards. I evaluated the limitations of the original Weight
                 Tracker application, identified an opportunity to improve its functionality, and designed a solution
                 that separates searching logic from the user interface and database operations. This separation also
                 makes the code easier to maintain, test, and modify.</p>
-            The enhancement also supports Course Outcome 4, which emphasizes the use of appropriate computing tools
-            and techniques to develop solutions that accomplish specific goals. I applied Java collections, sorting
-            techniques, binary search, automated unit testing, and performance benchmarking to implement and
-            evaluate the enhancement. Comparing linear search and binary search helped me justify my algorithm
-            selection using both theoretical complexity and measured execution times.
-            One of the most valuable aspects of this enhancement was learning the importance of testing individual
-            components rather than assuming that a successful build means the application is functioning correctly.
-            When the weight-history table initially displayed no records, I investigated the database insertion
-            process, confirmed that SQLite was successfully storing and retrieving records, and then isolated the
-            problem to the date-search implementation. This systematic debugging process helped me identify the
-            date-format error without making unnecessary changes to working database functionality.
 
-            <p> I also gained a better understanding of how small implementation errors can affect an algorithm's
+            <p>     The enhancement also supports Course Outcome 4, which emphasizes the use of appropriate computing tools
+                and techniques to develop solutions that accomplish specific goals. I applied Java collections, sorting
+                techniques, binary search, automated unit testing, and performance benchmarking to implement and
+                evaluate the enhancement. Comparing linear search and binary search helped me justify my algorithm
+                selection using both theoretical complexity and measured execution times.
+
+            <p>     One of the most valuable aspects of this enhancement was learning the importance of testing individual
+                components rather than assuming that a successful build means the application is functioning correctly.
+                When the weight-history table initially displayed no records, I investigated the database insertion
+                process, confirmed that SQLite was successfully storing and retrieving records, and then isolated the
+                problem to the date-search implementation. This systematic debugging process helped me identify the
+                date-format error without making unnecessary changes to working database functionality.</p>
+
+            <p>     I also gained a better understanding of how small implementation errors can affect an algorithm's
                 behavior. The incorrect boundary update in lowerBound() demonstrated why binary search requires careful
                 attention to index calculations and loop conditions. Developing unit tests helped me verify the
                 corrected behavior, while performance benchmarking provided a way to evaluate whether the algorithm
                 achieved its intended efficiency improvements.</p>
 
-            <p> Overall, this enhancement strengthened my understanding of the relationship between data structures,
+            <p>     Overall, this enhancement strengthened my understanding of the relationship between data structures,
                 algorithms, software testing, and application design. It also reinforced the importance of evaluating
                 solutions based on correctness, efficiency, and maintainability rather than functionality alone. These
                 are skills I can apply to future software development projects involving larger datasets, performance
@@ -279,7 +281,7 @@
             <a href="enhancements/css499_module5_backend_web_application_sean_fitzpatrick.zip">Enhancement 3 - Web
                 Application Backend</a><br>
             <br>
-            <p>     For enhancement 3 involving databases, we once again go back to the Weight Tracking mobile application
+            <p> For enhancement 3 involving databases, we once again go back to the Weight Tracking mobile application
                 developed in CS360 Mobile Architecture and Programming. The original application featured a very simple
                 SQLite database stored on the mobile device itself. This application was chosen for this enhancement
                 because, while this is a functional feature and works quite well for the initial version of the
@@ -287,25 +289,25 @@
                 erasing all stored records and any progress made by the user. This is a problem if someone needs to have
                 accurate tracking of their weight for health reasons.</p>
 
-            <p>     To fix the problem of database erasure when updating the application, I decided to implement a
+            <p> To fix the problem of database erasure when updating the application, I decided to implement a
                 cloud-based database that would not be affected by application updates or changing phones and needing to
                 re-install the application. To go even further, I decided to implement a full stack web application that
                 could do all of the same functionality of the android application.</p>
 
-            <p>     The first step of the database enhancement required a redesign of original relational database schema
+            <p> The first step of the database enhancement required a redesign of original relational database schema
                 into the document-oriented schema used by MongoDB Atlas. There were now two primary collections, users
                 and weights, which maintain a referenced one-to-many relationship through MongoDB ObjectId identifiers.
                 Instead of referencing historical weight values with a specific username, they now reference a unique
                 ObjectId associated with a specific user. This design improves scalability, maintainability, and
                 user-specific data retrieval while allowing individual weight records to be managed independently.</p>
 
-            <p>     The migration required several data transformations, including string-based dates into native BSON Date
+            <p> The migration required several data transformations, including string-based dates into native BSON Date
                 values, replacing plaintext passwords with Argon2Id password hashes, and preserving legacy record
                 identifiers to maintain migration traceability. Additionally, active goal settings previously stored in
                 Android SharedPreferences were incorporated into the user documents, enabling consistent access across
                 both the Android and web applications.</p>
 
-            <p>     The redesigned document schema also facilitated the implementation of a compound index on the userId and
+            <p> The redesigned document schema also facilitated the implementation of a compound index on the userId and
                 date fields. Performance benchmarking demonstrated a 99% reduction in the number of documents examined
                 across the three different dataset sizes, illustrating the effectiveness of the database optimization.
                 Migrating the application from SQLite to MongoDB Atlas introduced additional security considerations
@@ -319,24 +321,24 @@
                 enhanced application stores salted password hashes and verifies submitted credentials during
                 authentication.</p>
 
-            <p>     Along with Argon2Id, I implemented JSON Web Token authentication to establish authenticated sessions
+            <p> Along with Argon2Id, I implemented JSON Web Token authentication to establish authenticated sessions
                 between client applications and the backend. Successful authentication causes the server to generate a
                 signed token containing the user’s unique MongoDB ObjectId. Authenticated middleware verifies the token
                 before allowing access to protected API endpoints. Additionally, database operations are restricted
                 using the authenticated user’s ObjectId, ensuring that users can only retrieve, modify, or delete their
                 own weight records.</p>
 
-            <p>     Additional security measures included server-side input validation, authentication rate limiting, HTTP
+            <p> Additional security measures included server-side input validation, authentication rate limiting, HTTP
                 security headers through Helmet, and the separation of sensitive database credentials and signing
                 secrets from the application source code through environment variables. Together, these improvements
                 establish a layered security architecture that reduces the risk of unauthorized access, credential
                 exposure, injection attacks, and automated authentication attempts.</p>
 
-            <p>     Implementing these security mechanisms strengthened my understanding of secure application development
+            <p> Implementing these security mechanisms strengthened my understanding of secure application development
                 and demonstrated the importance of considering security throughout the software development lifecycle
                 rather than treating it as an isolated requirement.</p>
 
-            <p>     To complete the Android side of the enhancement, I needed to implement cloud-based API requests and
+            <p> To complete the Android side of the enhancement, I needed to implement cloud-based API requests and
                 remove the SQLite operations after successfully migrating the database from SQLite to MongoDB. This
                 required significant modifications to support communication with the centralized database. Rather than
                 redesigning the entire application, I leveraged the repository and service architecture established
@@ -347,12 +349,12 @@
                 and processing server responses. I transitioned from synchronous local queries to asynchronous API
                 requests because network operations introduce latency and potential connectivity failures.</p>
 
-            <p>     The migration also required replacing integer-based record identifiers with string representations of
+            <p> The migration also required replacing integer-based record identifiers with string representations of
                 MongoDB ObjectIds and implementing date conversion between MongoDB and Android-compatible formats.
                 Additionally, I developed a conditional migration process to transfer active goal settings from Android
                 SharedPreferences into MongoDB without overwriting existing cloud settings.</p>
 
-            <p>     Throughout the integration process, I preserved the algorithmic improvements implemented during the
+            <p> Throughout the integration process, I preserved the algorithmic improvements implemented during the
                 previous enhancement, including the sorted in-memory date index and binary search algorithm. Historical
                 weight records retrieved from MongoDB are converted into application objects and processed using the
                 existing filtering and visualization components. This demonstrates how database-level indexing and
@@ -363,48 +365,48 @@
                 Controlled testing verified that the application correctly accepted the most recent response while
                 ignoring an artificially delayed response.</p>
 
-            <p>     Ultimately, the Android integration transformed the original standalone application into a client of a
+            <p> Ultimately, the Android integration transformed the original standalone application into a client of a
                 centralized, authenticated database architecture. This enabled the Android and web applications to
                 access the same user accounts, active goal settings, and historical weight records while maintaining
                 consistent business rules and data management functionality. Completing this enhancement strengthened my
                 understanding of asynchronous programming, distributed application architecture, database integration,
                 and the importance of modular software design.</p>
 
-            <p>     To demonstrate the benefits of transitioning from a local SQLite database to a centralized MongoDB Atlas
+            <p> To demonstrate the benefits of transitioning from a local SQLite database to a centralized MongoDB Atlas
                 database, I developed a web-based interface that provides an alternative method of accessing the Weight
                 Tracker application. The web interface was developed using HTML, CSS, and JavaScript and is hosted
                 through the existing Express server. Rather than developing a separate backend, the web application
                 utilizes the same REST API and database infrastructure as the Android application.</p>
 
-            <p>     The web application incorporates a reusable API request function that utilizes JavaScript's Fetch API
+            <p> The web application incorporates a reusable API request function that utilizes JavaScript's Fetch API
                 and asynchronous programming to communicate with the backend. This function centralizes HTTP request
                 construction, authentication token transmission, response processing, and error handling. By reusing the
                 existing API endpoints, both applications adhere to the same authentication, authorization, and data
                 validation requirements without duplicating backend functionality.</p>
 
-            <p>     The web interface reproduces the primary functionality of the Android application, including account
+            <p> The web interface reproduces the primary functionality of the Android application, including account
                 registration, authentication, active goal management, historical weight tracking, and CRUD operations.
                 Additionally, I implemented date-range filtering and a historical weight graph using the native HTML
                 Canvas API. These visualization components allow users to examine their historical progress while
                 maintaining consistency with the functionality available through the Android application.</p>
 
-            <p>     Additional safeguards were implemented to prevent duplicate submissions, handle unsuccessful network
+            <p> Additional safeguards were implemented to prevent duplicate submissions, handle unsuccessful network
                 requests, validate user input, and maintain consistency between the displayed information and the
                 centralized database. Following successful weight record modifications, the application retrieves the
                 updated records from MongoDB and refreshes the historical table and graph.</p>
 
-            <p>     The development of the web interface demonstrates the scalability and extensibility of the enhanced
+            <p> The development of the web interface demonstrates the scalability and extensibility of the enhanced
                 database architecture. Users can authenticate using the same account across both platforms and access
                 their historical weight records and active goal settings without manually transferring information
                 between devices. This functionality was not available in the original SQLite-based application and
                 illustrates the practical advantages of centralized database management and separation between client
                 applications and backend services.</p>
 
-            <p>     Completing this portion of the enhancement strengthened my understanding of web development, REST API
+            <p> Completing this portion of the enhancement strengthened my understanding of web development, REST API
                 integration, asynchronous programming, cross-platform application architecture, and the importance of
                 designing database systems that accommodate multiple independent client applications.</p>
 
-            <p>     This enhancement was a very difficult and time-consuming part of the project. The idea of switching to a
+            <p> This enhancement was a very difficult and time-consuming part of the project. The idea of switching to a
                 cloud-based database and implementing a web application interface that has the same features and
                 functionality as the mobile application seemed difficult enough when I first began the planning for this
                 project, but after getting into it and learning what I had to do and how in order to accomplish
