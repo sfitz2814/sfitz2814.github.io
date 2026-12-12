@@ -12,7 +12,7 @@
             <h1>Sean Fitzpatrick ePortfolio</h1>
             <h2>SNHU CS499 Computer Science Capstone</h2>
         </div>
-        <div class="container" id="intro">
+        <div class="info" id="intro">
             <h2>Introduction</h2>
             <p>This ePortfolio showcases the knowledge I have gained during my time at SNHU enrolled in the B.S.
                 Computer Science
@@ -21,7 +21,7 @@
                 algorithmic design and implementation, database management, and many other concepts.
             </p>
         </div>
-        <div class="container" id="toc">
+        <div class="info" id="toc">
             <h2>Table of contents</h2>
             <ul>
                 <li><a href="#selfassess">Self-Assessment</a></li>
@@ -52,7 +52,7 @@
                 <li><a href="#conclusion">Conclusion</a></li>
             </ul>
         </div>
-        <div class="container" id="selfassess">
+        <div class="info" id="selfassess">
             <h3>Self-Assessment</h3>
             <p> The professional self-assessment will demonstrate my growth as a software developer
                 throughout the Computer Science program and explain how the knowledge and skills I have
@@ -74,94 +74,640 @@
                 my strengths, identify areas where I can continue to improve, and explain how my technical and
                 professional skills will contribute to my future career in computer science.</p>
         </div>
-        <div class="container" id="codereview">
+        <div class="info" id="codereview">
             <h3>Code Review</h3>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/Pv4GN4zCHw0" title="Code Review Video"
                 frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
             </iframe>
             <p><a href="https://youtu.be/Pv4GN4zCHw0?si=KbdLPdHRQStj5mLw" target="new">Code Review Video</a></p>
         </div>
-        <div class="container" id="enhance1">
-            <h3>Enhancement 1 - Software Engineering and Design</h3>
-            <a href="enhancements/cs499_module3_enhancement1_sean_fitzpatrick.zip">Enhancement 1 Download</a>
-            <p> The artifact that I chose for this and all enhancements of the capstone project is my Weight Tracker
-                mobile application. The original application was developed during the CS360 Mobile Application and
-                Programming course that I took over the summer. The original application has several features that I
-                have wanted to change or upgrade since its original development phase. The initial account creation and
-                login feature links all user submitted data to a single user account, keeping all recorded weights from
-                displaying on the same data table. Once an account is created, the app asks if the user would like to
-                receive SMS notifications when they reach their chosen weight goal. The main feature of the app uses an
-                SQLite database to store a user’s goal weight and all recorded daily weights. When the goal is reached
-                (exactly), a congratulatory SMS message is sent to the number submitted by the user (if they chose to
-                allow the message).</p>
+        
+<div class="info" id="enhance1">
+    <h3>Enhancement 1 - Software Engineering and Design</h3>
 
-            <p> This artifact was chosen because since the original development of it, I have been coming up with
-                changes and enhancements that I wanted to implement if I had ever had the time. Even if I hadn’t chosen
-                to use it for this capstone project, I would have eventually upgraded the application. I use it
-                regularly to track my own weight loss and continuously come up with new features and functionality that
-                I would like to add to it. For this enhancement, I have been able to showcase my ability to take
-                existing code and make it more efficient and modular. For example, originally most of my features were
-                being handled through the MainActivity.java class file. Changing this to a more modular design, by
-                taking similar features and separating them into categorized class files, allows me to re-use my own
-                code with projects that are similar in design. It will help me speed up development time and make more
-                efficient applications. This enhancement also showcases my ability to research how to solve problems or
-                implement features using libraries that I have never worked with before. For example, I have utilized
-                libraries in Python that allow me to implement data charts that pull from CSV files, but I have never
-                created charts in Java or any other language. By choosing to implement a function I had never really
-                touched before, I needed to research the best option for my needs and determine how to adapt it to my
-                current project. This shows a level of resourcefulness that engineers and developers need to have to
-                adapt to the needs and requirements set forth by clients.</p>
+    <a href="enhancements/cs499_module3_enhancement1_sean_fitzpatrick.zip">
+        Enhancement 1 Download
+    </a>
 
-            <p> Along with the modular changes and implementation of a visual graph to track weight changes, I have
-                implemented a few quality-of-life changes to the application. First, when entering a weight that
-                contains decimal places, the table displays the difference in the new weight and the goal weight with
-                many decimal places. I changed this to save the original entered weight to the database but display only
-                at most two decimal places on the table. Another change I implemented came after the addition of the
-                line graph. The linear layout of the weight table screen meant that the screen could not be scrolled if
-                the data went off the edge. The line graph made it a certainty that after a few entries, the full table
-                would not be seen. I changed this to a scrollview layout, so that now the user can easily scroll up and
-                down on the screen to get the full view of data. I removed the SMS notification and replaced it with a
-                push notification instead. This works in conjunction with a new addition to the weight tracker called
-                GoalType. This uses a radio button to establish if the user wants to lose weight or gain weight. This
-                combination triggers the push notification upon reaching the goal in two situations: the first being if
-                the goal weight is reached exactly. The second relies on a selection of a GoalType (lose or gain). If
-                the user is trying to lose weight, the notification will trigger if the daily entered weight is less
-                than or equal to the goal weight. Likewise, if they are trying to gain weight, it will trigger if the
-                entered weight is greater than or equal to the goal weight.</p>
+    <h4 class="enhancement-subheading">
+        Artifact Overview and Selection
+    </h4>
 
-            <p> I have made significant progress towards meeting the course outcomes with this enhancement. The shift
-                from its original design to one that is more modular makes progress towards outcome 4, where I
-                demonstrate my ability to apply programming techniques and development tools to improve an existing
-                solution. By separating code blocks into categories and specific class files, I make it easier for
-                someone to come in and look at the code and have a better time trying to understand the flow of the
-                program. By going through and implementing better commenting, I also accomplish this task. Proper
-                commenting of code blocks can help explain the thought process behind functions. The implementation of
-                the line graph demonstrates an ability to design and implement a computing solution using algorithmic
-                principles and established practices, like outcome 3 requires. It requires me to research and adapts
-                methodology to work with my program code.</p>
+    <p>
+        The artifact that I chose for this and all enhancements of the
+        capstone project is my Weight Tracker mobile application. The
+        original application was developed during the CS360 Mobile
+        Architecture and Programming course. The original application
+        features account creation and authentication, daily weight
+        tracking, goal weight management, and SMS notifications when
+        a user reaches their selected weight goal.
+    </p>
 
-            <p> I have been incredibly nervous about the scope of the enhancements I have chosen to implement for this
-                project. Since the initial planning of the project, I have been worried that I bit off more than I could
-                chew. Throughout the development and implementation of this first enhancement, I have discovered that I
-                am more capable than I had originally believed. The research and planning I have put into developing
-                this enhancement has paid off, allowing me to have an easier time changing my original application into
-                what it will become at the end of the course. I have also learned that it is much easier to implement
-                certain functionality during the initial development process than it is to do it later. For example,
-                changing my original code to a more modular design would have been much easier in the beginning, since I
-                wouldn’t have had to make sure that all of the necessary code was pointing to the correct class files
-                after changing and not to functions that no longer exist. Moving features like the login validation to a
-                separate class means that I must remove all mention of the original code in the main class file. There
-                are greater opportunities for bugs and errors when modifying code after the fact. I faced several
-                challenges during this where creation of a new class file caused errors in another when functions were
-                moved and removed or were no longer being called where the code expected them.</p>
+    <p>
+        The original application utilizes a local SQLite database to
+        store user account information and historical weight records.
+        Each weight record is associated with a specific user account,
+        preventing records belonging to different users from being
+        displayed together. The original notification system required
+        the user to provide a phone number and grant SMS permissions.
+        A congratulatory message was sent when the user's recorded
+        weight exactly matched their goal weight.
+    </p>
 
-            <p> I am continually learning as I develop this program and through this journey, I am bettering myself as a
-                Software Engineer/Developer. I am discovering where I need more help and where my skills lie.</p>
-            </p>
+    <p>
+        This artifact was chosen because, since its original development,
+        I have continuously identified changes and enhancements that I
+        wanted to implement. Even if I had not chosen this application
+        for my capstone project, I would have eventually upgraded it.
+        I regularly use the application to track my own weight loss,
+        which has allowed me to identify limitations and opportunities
+        for improvement from both a developer and an end-user
+        perspective.
+    </p>
 
+    <h4 class="enhancement-subheading">
+        Modular Design and Class Structure
+    </h4>
 
-        </div>
-        <div class="container" id="enhance2">
+    <p>
+        One of the primary objectives of this enhancement was to improve
+        the organization, maintainability, and reusability of the
+        application. In the original implementation, much of the
+        application's functionality was handled directly through
+        MainActivity.java. Combining multiple responsibilities within
+        a single class made the application more difficult to maintain,
+        troubleshoot, and expand. As additional features were
+        implemented, the size and complexity of MainActivity would
+        continue to increase.
+    </p>
+
+    <p>
+        To address this limitation, I refactored the application into
+        a more modular design by separating related responsibilities
+        into dedicated Java classes. This included separating
+        authentication, session management, goal management, weight
+        record management, notification handling, and data processing
+        from the primary activity. The resulting architecture utilizes
+        service classes, repository classes, and data model classes
+        to establish a separation of concerns throughout the
+        application.
+    </p>
+
+    <p>
+        The AuthService class represents the authentication component,
+        while UserRepository represents the data access component
+        associated with user accounts. SessionManager provides a
+        dedicated component for managing the active user session.
+        Separating these responsibilities reduces the amount of
+        authentication and account management logic that must be
+        maintained directly within MainActivity.
+    </p>
+
+    <p>
+        Goal-related functionality is organized through GoalService,
+        GoalRepository, GoalSettings, and WeightGoalType. These
+        components separate goal management, data access, goal
+        configuration, and the representation of weight-loss and
+        weight-gain objectives. Similarly, WeightService,
+        WeightRepository, and WeightRecord provide dedicated
+        components for weight-related operations, historical record
+        access, and the representation of individual weight records.
+    </p>
+
+    <p>
+        Additional responsibilities are represented by
+        NotificationService, DataTable, and WeightGraphDataProcessor.
+        These components separate notification management, tabular
+        data presentation, and the preparation of historical weight
+        information for graphical representation.
+    </p>
+
+    <p>
+        The repository and service architecture establishes a
+        separation between the presentation, business logic, and
+        data access responsibilities of the application. Rather than
+        requiring MainActivity to perform every operation directly,
+        functionality can be accessed through method calls to
+        specialized components. Service classes provide application
+        functionality, repository classes establish a boundary
+        between the application and its underlying data storage,
+        and data model classes provide structured representations
+        of information exchanged between components.
+    </p>
+
+    <p>
+        This design follows the software engineering principles of
+        separation of concerns and single responsibility. Reducing
+        the number of unrelated responsibilities within individual
+        classes improves readability and makes it easier to modify
+        or replace specific components without requiring extensive
+        changes throughout the application. It also creates
+        opportunities for individual components to be tested
+        independently.
+    </p>
+
+    <figure class="enhancement-figure class-structure">
+        <img
+            src="images/modular_classes.png"
+            alt="Java package structure showing the modular classes
+                 of the Weight Tracker application"
+            loading="lazy"
+        >
+        <figcaption>
+            Figure 1. Current modular class structure of the Weight
+            Tracker application. The architectural foundation was
+            established during Enhancement 1 and expanded throughout
+            Enhancements 2 and 3.
+        </figcaption>
+    </figure>
+
+    <p>
+        As demonstrated in Figure 1, the application is organized into
+        multiple specialized components rather than relying on a
+        single class to handle most of its functionality. This
+        architectural foundation also supported the subsequent
+        implementation of date-range searching through WeightDateSearch
+        during Enhancement 2 and cloud-based database communication
+        through ApiClient during Enhancement 3.
+    </p>
+
+    <p>
+        The modular design allows me to reuse portions of my own code
+        in future projects with similar requirements. Establishing
+        reusable components can reduce development time while
+        improving the maintainability and extensibility of future
+        applications.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Historical Weight Visualization
+    </h4>
+
+    <p>
+        Another major enhancement was the implementation of a line
+        graph that allows users to visualize their historical weight
+        changes. The original application displayed historical
+        weight records exclusively through a data table. Although
+        this provided access to individual records, it did not
+        provide an efficient way to identify long-term trends or
+        fluctuations in weight.
+    </p>
+
+    <p>
+        Implementing the line graph required connecting the
+        visualization component to the historical weight records
+        stored in the SQLite database. The application retrieves
+        weight records associated with the active user account.
+        Each historical record contains a recorded weight and its
+        corresponding date, providing the information necessary
+        to represent weight changes over time.
+    </p>
+
+    <p>
+        The visualization process requires organizing the retrieved
+        records chronologically and converting the stored information
+        into data points that can be displayed by the graphing
+        component. The horizontal axis represents the dates
+        associated with the historical records, while the vertical
+        axis represents weight values. Connecting these individual
+        data points provides a visual representation of changes
+        in weight over time.
+    </p>
+
+    <p>
+        The WeightGraphDataProcessor component represents the
+        separation of graph data preparation from the presentation
+        responsibilities of the application. This separation reduces
+        the amount of data processing that must be handled directly
+        by the user interface and provides a dedicated location for
+        maintaining visualization-related functionality.
+    </p>
+
+    <p>
+        The line graph provides two separate data series that allow
+        the user to compare historical weight records against their
+        goal weight. The first data series, represented by the blue
+        line, displays the user's recorded daily weights. The second
+        data series, represented by the green line, displays the
+        goal weight. Including both data series within the same
+        graph allows the user to visually evaluate their progress
+        rather than relying exclusively on the numerical differences
+        displayed in the historical weight table.
+    </p>
+
+    <figure class="enhancement-figure line-graph">
+        <img
+            src="images/linegraph.png"
+            alt="Weight Tracker Android application displaying daily
+                 recorded weights in blue and goal weights in green"
+            loading="lazy"
+        >
+        <figcaption>
+            Figure 2. Historical weight visualization displaying
+            daily recorded weights in blue and goal weights in
+            green, alongside the historical weight table.
+        </figcaption>
+    </figure>
+
+    <p>
+        As demonstrated in Figure 2, the graph and historical weight
+        table provide two complementary methods of displaying the
+        user's information. The graph provides a visual representation
+        of overall trends and progress, while the table allows the
+        user to examine individual weight records, goal weights,
+        and calculated differences. Providing both methods of
+        visualization improves the usability of the application.
+    </p>
+
+    <p>
+        Before implementing this feature, my experience with data
+        visualization was primarily limited to Python libraries
+        that retrieved information from CSV files. I had never
+        implemented a graph within a Java-based Android application.
+        Completing this enhancement required researching available
+        graphing libraries, understanding their data requirements,
+        and determining how to integrate the visualization with
+        my existing application.
+    </p>
+
+    <p>
+        This enhancement demonstrates my ability to research
+        unfamiliar development tools and adapt existing technologies
+        to satisfy specific application requirements. This is an
+        important skill for software engineers and developers,
+        particularly when working with technologies that were not
+        covered during their formal education.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Goal Management and Notification Logic
+    </h4>
+
+    <p>
+        The original notification system only notified users when
+        their recorded weight exactly matched their goal weight.
+        This created a functional limitation because a user could
+        successfully exceed their goal without receiving a
+        notification. For example, a user attempting to reach a
+        weight of 180 pounds would not receive a notification if
+        their recorded weight decreased from 181 pounds to
+        179 pounds.
+    </p>
+
+    <p>
+        To address this limitation, I introduced a new goal type
+        setting represented by WeightGoalType. Radio buttons allow
+        the user to specify whether their objective is to lose
+        weight or gain weight. This setting determines which
+        comparison operation is used when evaluating a newly
+        recorded weight against the user's selected goal.
+    </p>
+
+    <p>
+        For a weight-loss goal, the application considers the goal
+        achieved when the recorded weight is less than or equal
+        to the goal weight. For a weight-gain goal, the application
+        considers the goal achieved when the recorded weight is
+        greater than or equal to the goal weight. An exact match
+        satisfies either goal type.
+    </p>
+
+    <p>
+        I also replaced the original SMS notification system with
+        an application-based notification system. This removes the
+        application's dependence on SMS messaging for goal
+        notifications. Separating notification functionality into
+        NotificationService also supports the modular architecture
+        by establishing a dedicated component for notification
+        management.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Goal Calculation and Notification Testing
+    </h4>
+
+    <p>
+        Evaluating the goal notification logic requires testing
+        recorded weights that fall below, above, and exactly on
+        the selected goal weight. The following test cases establish
+        the expected behavior of the application under both
+        weight-loss and weight-gain conditions, assuming that
+        notifications are enabled and the required permissions
+        have been granted.
+    </p>
+
+    <table class="test-case-table">
+        <caption>
+            Table 1. Expected Goal Notification Behavior
+        </caption>
+
+        <thead>
+            <tr>
+                <th>Test Case</th>
+                <th>Goal Type</th>
+                <th>Goal Weight</th>
+                <th>Recorded Weight</th>
+                <th>Expected Notification</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Lose</td>
+                <td>180.00</td>
+                <td>175.00</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Lose</td>
+                <td>180.00</td>
+                <td>180.00</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Lose</td>
+                <td>180.00</td>
+                <td>185.00</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Gain</td>
+                <td>180.00</td>
+                <td>175.00</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Gain</td>
+                <td>180.00</td>
+                <td>180.00</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Gain</td>
+                <td>180.00</td>
+                <td>185.00</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Lose</td>
+                <td>180.00</td>
+                <td>179.99</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Lose</td>
+                <td>180.00</td>
+                <td>180.01</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>Gain</td>
+                <td>180.00</td>
+                <td>179.99</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>Gain</td>
+                <td>180.00</td>
+                <td>180.01</td>
+                <td>Yes</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>
+        The test cases presented in Table 1 incorporate boundary-value
+        analysis by evaluating values immediately above and below
+        the selected goal weight. Testing these conditions is
+        particularly important because an incorrect comparison
+        operator could prevent a notification from being triggered
+        when a user successfully reaches their goal or could cause
+        a notification to be triggered prematurely.
+    </p>
+
+    <p>
+        Additional testing should evaluate the calculation of the
+        difference between the recorded weight and the goal weight.
+        These tests should include positive differences, negative
+        differences, exact matches, and values containing decimal
+        places. Evaluating these conditions would help ensure that
+        the calculated differences displayed within the historical
+        weight table remain accurate.
+    </p>
+
+    <p>
+        The modular architecture also provides an opportunity to
+        implement automated unit tests using JUnit. Separating
+        goal evaluation and weight calculation logic from Android
+        notification functionality would allow these calculations
+        to be tested independently of the user interface, database,
+        and Android operating system. Integration testing could
+        then be used to verify that notifications are delivered
+        correctly when the goal conditions and notification
+        permission requirements are satisfied.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        User Experience and Quality-of-Life Improvements
+    </h4>
+
+    <p>
+        Along with the modular changes and implementation of the
+        historical weight graph, I implemented several quality-of-life
+        improvements. The original application displayed excessive
+        decimal places when calculating the difference between the
+        user's recorded weight and goal weight.
+    </p>
+
+    <p>
+        I modified the display functionality to present a maximum
+        of two decimal places while preserving the original entered
+        weight in the database. This separates the formatting of
+        information presented to the user from the precision of
+        the underlying stored data. Maintaining the original
+        precision also prevents unnecessary modifications to
+        historical weight records.
+    </p>
+
+    <p>
+        Another limitation became apparent following the
+        implementation of the line graph. The original LinearLayout
+        did not allow the user to scroll when the displayed content
+        exceeded the available screen space. Adding the graph
+        increased the amount of content displayed on the screen,
+        making it difficult to view the entire historical weight
+        table after several records had been entered.
+    </p>
+
+    <p>
+        To resolve this issue, I incorporated a ScrollView into
+        the layout. This allows users to scroll through the
+        historical weight information while maintaining access
+        to both the graphical and tabular representations of
+        their data. This improvement demonstrates the importance
+        of evaluating how newly implemented functionality affects
+        the usability of existing application features.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Challenges and Software Engineering Reflection
+    </h4>
+
+    <p>
+        One of the most significant challenges I encountered during
+        this enhancement was refactoring functionality that had
+        originally been implemented directly within MainActivity.
+        Moving existing methods into separate classes introduced
+        errors when other portions of the application continued
+        to reference methods that had been relocated or removed.
+    </p>
+
+    <p>
+        For example, separating login validation into a dedicated
+        class required updating the original references to that
+        functionality. Refactoring involved more than simply moving
+        a block of code into a new file. It also required accounting
+        for dependencies between classes and ensuring that existing
+        functionality remained accessible through the new class
+        structure.
+    </p>
+
+    <p>
+        Diagnosing these types of errors requires identifying
+        unresolved method references, examining the relationships
+        between classes, and determining where the original
+        functionality has been relocated. Resolving the errors
+        requires updating affected method calls to reference the
+        appropriate classes and ensuring that the necessary
+        information is passed between components.
+    </p>
+
+    <p>
+        These challenges demonstrated the importance of understanding
+        application dependencies before modifying an existing
+        codebase. A change to one component can affect multiple
+        other components, particularly when the original application
+        was not designed with a clear separation of responsibilities.
+    </p>
+
+    <p>
+        This experience also reinforced the importance of incremental
+        refactoring and regression testing. Verifying existing
+        functionality after individual changes reduces the number
+        of potential causes when an error occurs. Automated tests
+        would further improve this process by providing a repeatable
+        method of verifying that existing business logic continues
+        to function correctly after architectural changes.
+    </p>
+
+    <p>
+        I also learned that it is much easier to implement certain
+        architectural decisions during the initial development
+        process than it is to implement them later. Establishing
+        a modular design during the original development of the
+        application would have reduced many of the challenges
+        I encountered while restructuring the existing code.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Alignment with Course Outcomes
+    </h4>
+
+    <p>
+        I have made significant progress toward meeting the course
+        outcomes through this enhancement. The implementation of
+        the historical weight graph and improved goal evaluation
+        logic supports Course Outcome 3, which focuses on designing
+        and evaluating computing solutions using established
+        computer science practices and standards.
+    </p>
+
+    <p>
+        Implementing these features required identifying limitations
+        within the existing application, researching potential
+        solutions, and adapting established programming techniques
+        to satisfy the application's requirements. The goal
+        notification logic also demonstrates the importance of
+        evaluating conditional operations under multiple scenarios,
+        including boundary conditions.
+    </p>
+
+    <p>
+        The enhancement also supports Course Outcome 4, which
+        emphasizes the use of appropriate computing tools and
+        techniques to develop solutions that accomplish specific
+        goals. Refactoring the application into a modular
+        architecture demonstrates my ability to improve an
+        existing software solution while considering maintainability,
+        reusability, extensibility, and testability.
+    </p>
+
+    <p>
+        By separating related responsibilities into dedicated
+        class files and improving the documentation of my code,
+        I have made the application easier for another developer
+        to understand and maintain. The modular architecture
+        established during this enhancement also provided the
+        foundation for the algorithmic and database improvements
+        implemented during subsequent enhancements.
+    </p>
+
+    <h4 class="enhancement-subheading">
+        Professional Growth
+    </h4>
+
+    <p>
+        I have been incredibly nervous about the scope of the
+        enhancements I have chosen to implement for this project.
+        Since the initial planning of the project, I have been
+        worried that I bit off more than I could chew. Throughout
+        the development and implementation of this first
+        enhancement, I have discovered that I am more capable
+        than I had originally believed.
+    </p>
+
+    <p>
+        The research and planning I put into developing this
+        enhancement paid off, allowing me to approach unfamiliar
+        technical challenges more effectively. The experience
+        strengthened my understanding of the relationship between
+        architectural decisions, application functionality,
+        maintainability, and software testing.
+    </p>
+
+    <p>
+        Overall, this enhancement strengthened my understanding
+        of modular software design, separation of concerns,
+        data visualization, conditional logic, user interface
+        design, and the importance of software testing. I am
+        continually learning as I develop this application,
+        discovering both my strengths and the areas in which
+        I can continue to improve as a software engineer and
+        developer.
+    </p>
+
+</div>
+
+        <div class="info" id="enhance2">
             <h3>Enhancement 2 - Algorithms and Data Structures</h3>
             <a href="enhancements/cs499_module4_enhancement2_sean_fitzpatrick.zip">Enhancement 2 Download</a><br>
             <br>
@@ -274,7 +820,7 @@
                 requirements, and more complex application architectures
             </p>
         </div>
-        <div class="container" id="enhance3">
+        <div class="info" id="enhance3">
             <h3>Enhancement 3 - Databases</h3>
             <a href="enhancements/cs499_module5_mobile_application_sean_fitzpatrick.zip">Enhancement 3 - Mobile
                 Application Download</a><br>
@@ -415,7 +961,7 @@
                 required several other minor features to make it work. It almost seemed never-ending.</p>
 
         </div>
-        <div class="container" id="footer">
+        <div class="info" id="footer">
             <h2 id="conclusion">Conclusion</h2>
             <p>This ePortfolio is a living document and will continue to be updated and improved throughout
                 the development lifecycle of this project. As enhancements are developed and integrated into
