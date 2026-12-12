@@ -474,6 +474,31 @@ p {
     }
 }
 
+/* Professional Self-Assessment */
+
+#selfassess p {
+    margin: 20px 100px;
+    line-height: 1.6;
+}
+
+#selfassess .enhancement-subheading {
+    margin: 40px 100px 15px;
+    color: #245c24;
+}
+
+/* Responsive Self-Assessment */
+
+@media screen and (max-width: 768px) {
+
+    #selfassess p {
+        margin: 20px 15px;
+    }
+
+    #selfassess .enhancement-subheading {
+        margin: 30px 15px 15px;
+    }
+}
+
 
 /* Responsive Enhancement 3 formatting */
 
