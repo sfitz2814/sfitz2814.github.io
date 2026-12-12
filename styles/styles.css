@@ -1,19 +1,45 @@
-body {
-    background-color: white;
-    width: 1000px;
-    margin-left: 400px;
+
+/* General page layout */
+
+* {
+    box-sizing: border-box;
 }
 
-div {
-    border: 1px solid black;
-    margin-left: 10px;
-    margin-right: 10px;
+body {
+    background-color: white;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
 }
+
+.container {
+    border: 1px solid black;
+    margin: 0;
+    padding: 0;
+}
+
+.info {
+    border: none;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* Header */
 
 .container#header {
     background-color: green;
     color: white;
+    padding: 20px;
 }
+
+#header h1,
+#header h2 {
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* Links */
 
 a:link {
     color: black;
@@ -27,14 +53,488 @@ a:hover {
     color: blue;
 }
 
-h1 {
-    text-align: center;
-}
+/* Headings and paragraphs */
 
+h1,
 h2 {
     text-align: center;
 }
 
+p {
+    margin: 20px 100px;
+    line-height: 1.6;
+}
+
 #update {
     text-align: center;
+}
+
+/* Embedded YouTube video */
+
+#codereview iframe {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 30px auto;
+    border: none;
+}
+
+#codereview p {
+    text-align: center;
+    margin: 20px auto;
+}
+
+/* Enhancement subsection headings */
+
+.enhancement-subheading {
+    margin: 40px 100px 15px;
+    color: #245c24;
+}
+
+#enhance1 p {
+    margin: 20px 100px;
+    line-height: 1.6;
+}
+
+/* Enhancement screenshots */
+
+.enhancement-figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 30px 0;
+    padding: 0;
+    text-align: center;
+}
+
+.enhancement-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.class-structure img {
+    width: 393px;
+}
+
+.line-graph img {
+    width: 300px;
+}
+
+.enhancement-figure figcaption {
+    width: 100%;
+    max-width: 600px;
+    margin: 12px auto 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #555555;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Test case table */
+
+.test-case-table {
+    display: table;
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.test-case-table th,
+.test-case-table td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: center;
+}
+
+.test-case-table th {
+    background-color: green;
+    color: white;
+}
+
+.test-case-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.test-case-table caption {
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.code-screenshot {
+    width: 100%;
+}
+
+.code-screenshot img {
+    width: 850px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Enhancement 2 filter screenshot comparison */
+
+#enhance2 .comparison-figure {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#enhance2 .image-comparison {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#enhance2 .comparison-image {
+    width: 280px;
+    max-width: 100%;
+}
+
+#enhance2 .comparison-image img {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+#enhance2 .comparison-image span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Enhancement 3 - Narrative formatting */
+
+#enhance3 p {
+    margin: 20px 100px;
+    line-height: 1.6;
+}
+
+#enhance3 .enhancement-subheading {
+    margin: 40px 100px 15px;
+    color: #245c24;
+}
+
+/* Enhancement 3 - Database screenshots */
+
+#enhance3 .database-figure {
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#enhance3 .database-figure img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+/* Scrollable tables */
+
+#enhance3 .table-scroll {
+    width: 90%;
+    margin: 30px auto;
+    overflow-x: auto;
+}
+
+#enhance3 .table-scroll .test-case-table {
+    width: 100%;
+    margin: 0 auto;
+}
+
+#enhance3 .test-case-table {
+    font-size: 14px;
+}
+
+#enhance3 .test-case-table th,
+#enhance3 .test-case-table td {
+    padding: 12px;
+    vertical-align: middle;
+    line-height: 1.4;
+}
+
+/* Benchmark calculation formula */
+
+.formula-block {
+    width: 80%;
+    box-sizing: border-box;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Client-server architecture diagram */
+
+.architecture-diagram {
+    width: 85%;
+    max-width: 750px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.architecture-clients {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.architecture-box {
+    box-sizing: border-box;
+    background-color: #f0f7f0;
+    border: 2px solid #245c24;
+    border-radius: 6px;
+    padding: 20px;
+    font-weight: bold;
+    color: #245c24;
+    line-height: 1.6;
+}
+
+.architecture-clients .architecture-box {
+    width: 250px;
+    max-width: 100%;
+}
+
+.architecture-box small {
+    font-weight: normal;
+    color: #333333;
+}
+
+.architecture-server {
+    width: 90%;
+    max-width: 525px;
+    margin: 15px auto;
+}
+
+.architecture-database {
+    width: 70%;
+    max-width: 350px;
+    margin: 15px auto;
+    background-color: #e3f0e3;
+}
+
+.architecture-arrow {
+    font-size: 32px;
+    color: #245c24;
+    margin: 8px auto;
+}
+
+.architecture-label {
+    font-size: 13px;
+    color: #555555;
+    margin: 5px auto 15px;
+}
+
+.architecture-caption {
+    max-width: 600px;
+    margin: 20px auto 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #555555;
+    line-height: 1.5;
+}
+
+/* Android and web application comparison */
+
+#enhance3 .platform-comparison-figure {
+    width: 95%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.platform-comparison {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.platform-mobile {
+    width: 240px;
+    max-width: 100%;
+}
+
+.platform-web {
+    width: 500px;
+    max-width: 100%;
+}
+
+#enhance3 .platform-mobile img,
+#enhance3 .platform-web img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.platform-mobile span,
+.platform-web span {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* Enhancement 3 paragraph formatting */
+
+#enhance3 p {
+    margin: 20px 100px;
+    line-height: 1.6;
+}
+
+/* Enhancement 3 database screenshots */
+
+.database-screenshot {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.database-screenshot img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 650px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* Database benchmark tables */
+
+.benchmark-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.benchmark-table th,
+.benchmark-table td {
+    padding: 10px;
+    text-align: center;
+}
+
+.benchmark-table td:first-child {
+    text-align: left;
+}
+
+/* Responsive formatting */
+
+@media screen and (max-width: 768px) {
+
+    #enhance3 p {
+        margin: 20px 15px;
+    }
+
+    #enhance3 .enhancement-subheading {
+        margin: 30px 15px 15px;
+    }
+
+    .database-screenshot {
+        width: 100%;
+    }
+
+    #enhance3 .test-case-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    #enhance3 .test-case-table th,
+    #enhance3 .test-case-table td {
+        padding: 6px;
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* Responsive Enhancement 3 formatting */
+
+@media screen and (max-width: 700px) {
+
+    #enhance3 p {
+        margin: 20px 15px;
+    }
+
+    #enhance3 .enhancement-subheading {
+        margin: 30px 15px 15px;
+    }
+
+    #enhance3 .test-case-table {
+        width: 95%;
+        font-size: 12px;
+    }
+
+    #enhance3 .test-case-table th,
+    #enhance3 .test-case-table td {
+        padding: 8px;
+    }
+
+    #enhance3 .architecture-diagram {
+        width: 95%;
+    }
+
+    .architecture-server,
+    .architecture-database {
+        width: 100%;
+    }
+
+    .formula-block {
+        width: 95%;
+    }
+}
+
+/* Responsive layout for smaller screens */
+
+@media screen and (max-width: 768px) {
+    .info {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    p,
+    #enhance1 p {
+        margin: 20px 10px;
+    }
+
+    .enhancement-subheading {
+        margin: 30px 10px 15px;
+    }
+
+    .test-case-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .test-case-table th,
+    .test-case-table td {
+        padding: 6px;
+    }
 }
